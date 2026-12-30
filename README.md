@@ -93,7 +93,7 @@ kith-website/
 
 ## Built By
 
-Small team in Richmond, VA and Washington, DC  
+Small team in Washington, DC and Washington, DC  
 Building infrastructure for regenerative family networks
 
 ## License
