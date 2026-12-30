@@ -1,3 +1,5 @@
+**Created:** 17 February 2026 · **Last edited:** 18 February 2026
+
 # Kith - Coordinate Help With People You Trust
 
 A website for Kith, a platform that helps families coordinate mutual aid through trusted circles.
